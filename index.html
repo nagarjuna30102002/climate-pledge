@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Climate Action Pledge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 🌍 HERO SECTION -->
+  <section id="hero">
+    <h1>Join the Climate Action Movement 🌿</h1>
+    <p>Take a small step today for a greener tomorrow.</p>
+    <button id="pledgeBtn">Take the Pledge</button>
+  </section>
+
+  <!-- 📊 KPI SECTION -->
+  <section id="kpi">
+    <h2>Community Progress</h2>
+    <div class="kpi-container">
+      <p>🎯 Target Pledges: <strong>1,000,000</strong></p>
+      <p>✅ Achieved: <span id="achieved">0</span></p>
+      <p>👩‍🎓 Students: <span id="students">0</span></p>
+      <p>👨‍💼 Professionals: <span id="professionals">0</span></p>
+    </div>
+  </section>
+
+  <!-- 💚 WHY TAKE ACTION -->
+  <section id="why">
+    <h2>Why Take Climate Action?</h2>
+    <p>Individual actions lead to powerful collective change. Together, we can create a better world for future generations.</p>
+  </section>
+
+  <!-- 📝 PLEDGE FORM -->
+  <section id="pledge-form">
+    <h2>Take the Climate Pledge</h2>
+    <form id="form">
+      <input type="text" id="name" placeholder="Full Name" required><br>
+      <input type="email" id="email" placeholder="Email" required><br>
+      <input type="tel" id="mobile" placeholder="Mobile Number" required><br>
+
+      <select id="state" required>
+        <option value="">Select State</option>
+        <option>Tamil Nadu</option>
+        <option>Karnataka</option>
+        <option>Maharashtra</option>
+        <option>Kerala</option>
+      </select><br>
+
+      <label><input type="radio" name="profile" value="Student" required> Student</label>
+      <label><input type="radio" name="profile" value="Professional"> Working Professional</label>
+      <label><input type="radio" name="profile" value="Other"> Other</label><br>
+
+      <h4>Select Your Commitments 🌱</h4>
+      <label><input type="checkbox" value="recycle"> I will recycle waste</label><br>
+      <label><input type="checkbox" value="plant"> I will plant a tree</label><br>
+      <label><input type="checkbox" value="save"> I will save electricity</label><br>
+
+      <p class="privacy-note">Your email and mobile number are private and never displayed publicly.</p>
+      <button type="submit">Submit Pledge</button>
+    </form>
+  </section>
+
+  <!-- 🎓 CERTIFICATE -->
+  <section id="certificate"></section>
+
+  <!-- 🧱 PLEDGE WALL -->
+  <section id="pledge-wall">
+    <h2>Community Pledge Wall</h2>
+    <table id="wall">
+      <tr><th>ID</th><th>Name</th><th>Date</th><th>Profile</th><th>⭐</th></tr>
+    </table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
